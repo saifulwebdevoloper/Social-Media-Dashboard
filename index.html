@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="dashboard">
+    <h2>📊 Social Media Dashboard</h2>
+    <p class="subtitle">Multi-platform analytics & management</p>
+
+    <!-- Overview Cards -->
+    <div class="cards">
+      <div class="card instagram">
+        <i class="fab fa-instagram"></i>
+        <h3>Instagram</h3>
+        <p>Followers: <span id="insta-followers">12.5k</span></p>
+        <p>Engagement: <span id="insta-engagement">4.2%</span></p>
+      </div>
+      <div class="card twitter">
+        <i class="fab fa-twitter"></i>
+        <h3>Twitter</h3>
+        <p>Followers: <span id="twitter-followers">8.2k</span></p>
+        <p>Engagement: <span id="twitter-engagement">3.1%</span></p>
+      </div>
+      <div class="card youtube">
+        <i class="fab fa-youtube"></i>
+        <h3>YouTube</h3>
+        <p>Subscribers: <span id="youtube-subs">25.4k</span></p>
+        <p>Views: <span id="youtube-views">120k</span></p>
+      </div>
+      <div class="card linkedin">
+        <i class="fab fa-linkedin"></i>
+        <h3>LinkedIn</h3>
+        <p>Connections: <span id="linkedin-connections">3.2k</span></p>
+        <p>Engagement: <span id="linkedin-engagement">2.5%</span></p>
+      </div>
+    </div>
+
+    <!-- Analytics Chart -->
+    <div class="chart-container">
+      <canvas id="followersChart"></canvas>
+    </div>
+
+    <!-- Scheduled Posts Table -->
+    <h3>Scheduled Posts</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Post Content</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Instagram</td>
+          <td>New Carousel Post</td>
+          <td>05 Jan 2026</td>
+          <td>Scheduled</td>
+        </tr>
+        <tr>
+          <td>Twitter</td>
+          <td>Promo Tweet</td>
+          <td>06 Jan 2026</td>
+          <td>Scheduled</td>
+        </tr>
+        <tr>
+          <td>YouTube</td>
+          <td>Upload Tutorial Video</td>
+          <td>07 Jan 2026</td>
+          <td>Draft</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <footer class="wave-footer">
+  <!-- Animated Wave SVG -->
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path d="M0,40 C120,80 240,0 360,20 480,40 600,80 720,60 840,40 960,0 1080,10 1200,20 1320,40 1440,30 L1440,0 L0,0 Z"></path>
+  </svg>
+
+  <div class="wave-content">
+    <h2 class="footer-title">Saiful<span>-dev</span></h2>
+    <p class="footer-desc">Follow me for more updates & portfolio projects</p>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/__classic_saiful__?igsh=MXA1ZHhrczI1Z3B5ZA==" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+
+    <p class="footer-copy">© 2026 Saiful-dev | All Rights Reserved</p>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
